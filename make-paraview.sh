@@ -42,7 +42,7 @@ pvsc_file=$scriptdir/$build_name.pvsc
 
 # Create standard pvsc file to connect to this build.
 cp -f $scriptdir/pvsc/ORNL/ORNL-riker.pvsc $pvsc_file
-sed -i "s/ORNL riker (OLCF Official)/$build_name/" $pvsc_file
+sed -i "s/ORNL riker/$build_name/" $pvsc_file
 sed -i "s|/sw/riker/paraview/pvsc|$scriptdir/pvsc|" $pvsc_file
 
 echo "Done!"
